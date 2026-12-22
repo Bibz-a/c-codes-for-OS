@@ -1,0 +1,13 @@
+# Compiled programs (gcc output has no extension on Linux):
+# ignore every file without a dot in its name, except the ones listed
+*
+!*/
+!*.*
+!Makefile
+!README
+!LICENSE
+
+# Other build output
+*.exe
+*.out
+*.o
